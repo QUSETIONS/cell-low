@@ -1,0 +1,223 @@
+{
+  "timestamp": 1765797672.0475621,
+  "wsi_info": {
+    "file_path": "./test_data/sample_wsi.svs",
+    "dimensions": [
+      20000,
+      15000
+    ],
+    "level_count": 4
+  },
+  "statistics": {
+    "ready": true,
+    "wsi_info": {
+      "file_path": "./test_data/sample_wsi.svs",
+      "dimensions": [
+        20000,
+        15000
+      ],
+      "level_count": 4
+    },
+    "uptime_seconds": 0.014312028884887695,
+    "system_stats": {
+      "start_time": 1765797672.0332778,
+      "annotations_created": 3,
+      "ai_tasks_completed": 0,
+      "coordinate_transformations": 0,
+      "total_processing_time": 0.0004513263702392578
+    },
+    "components": {
+      "annotation_manager": {
+        "total_annotations": 3,
+        "operation_count": 3,
+        "error_count": 0,
+        "memory_warnings": 0,
+        "current_annotations": 3,
+        "current_tool": "point",
+        "tool_state": "idle",
+        "selected_annotation": null,
+        "history_size": 3,
+        "history_index": 2,
+        "memory_usage_mb": 0,
+        "memory_peak_mb": 0,
+        "annotation_by_type": {
+          "point": 1,
+          "circle": 1,
+          "rectangle": 1
+        }
+      },
+      "ai_controller": {
+        "tasks": {
+          "total": 0,
+          "completed": 0,
+          "failed": 0,
+          "cancelled": 0,
+          "active": 0
+        },
+        "performance": {
+          "total_execution_time": 0.0,
+          "average_execution_time": 0.0,
+          "success_rate": 0.0
+        },
+        "memory": {
+          "cpu_memory_mb": 209.24609375,
+          "gpu_memory_mb": 0,
+          "total_memory_mb": 209.24609375
+        },
+        "gpu": {
+          "available": false,
+          "device_count": 0,
+          "device_names": [],
+          "memory_total": 0,
+          "memory_free": 0,
+          "cuda_version": "",
+          "driver_version": ""
+        }
+      },
+      "coordinate_mapper": {
+        "transforms": {
+          "total_transformations": 10,
+          "cache_hits": 8,
+          "cache_misses": 2,
+          "precision_corrections": 0,
+          "errors": 0
+        },
+        "cache": {
+          "cache_size": 2,
+          "hits": 8,
+          "misses": 2,
+          "hit_rate": 0.8,
+          "evictions": 0,
+          "cleanups": 0
+        },
+        "wsi_info": {
+          "dimensions": [
+            20000,
+            15000
+          ],
+          "level_count": 4,
+          "current_level": 1,
+          "level_scales": {
+            "0": 1.0,
+            "1": 2.0,
+            "2": 4.0,
+            "3": 8.0
+          }
+        },
+        "view_state": {
+          "scale_factor": 0.5,
+          "translation": [
+            100.0,
+            50.0
+          ],
+          "rotation_angle": 0.0
+        },
+        "precision": {
+          "epsilon": 1e-10,
+          "accumulation_errors": 4,
+          "correction_history_size": 0
+        }
+      },
+      "ai_system_status": {
+        "initialized": false,
+        "initialization_error": "没有可用的模型文件",
+        "memory_usage": {
+          "cpu_memory_mb": 209.24609375,
+          "gpu_memory_mb": 0,
+          "total_memory_mb": 209.24609375
+        },
+        "gpu_info": {
+          "available": false,
+          "device_count": 0,
+          "device_names": [],
+          "memory_total": 0,
+          "memory_free": 0,
+          "cuda_version": "",
+          "driver_version": ""
+        },
+        "active_tasks": 0,
+        "loaded_models": [],
+        "available_models": [],
+        "inference_engine_running": false,
+        "stats": {
+          "total_tasks": 0,
+          "completed_tasks": 0,
+          "failed_tasks": 0,
+          "cancelled_tasks": 0,
+          "total_execution_time": 0.0,
+          "average_execution_time": 0.0
+        }
+      }
+    },
+    "performance": {
+      "annotations_per_second": 3.0,
+      "ai_tasks_per_second": 0.0,
+      "average_processing_time": 0.00015044212341308594
+    }
+  },
+  "annotations": [
+    {
+      "id": "d9a88ed1-5614-4cd4-a94d-ffe76cc800ac",
+      "type": "point",
+      "coordinates": [
+        [
+          500.0,
+          300.0
+        ]
+      ],
+      "properties": {
+        "label": "细胞核"
+      },
+      "level": 1,
+      "confidence": 1.0,
+      "notes": "",
+      "creator": "user",
+      "timestamp": 1765797672.0349352
+    },
+    {
+      "id": "425fe233-9b8c-46e4-bd61-390b01679ac0",
+      "type": "circle",
+      "coordinates": [
+        [
+          800.0,
+          600.0
+        ],
+        [
+          850.0,
+          650.0
+        ]
+      ],
+      "properties": {
+        "radius": 50,
+        "label": "细胞"
+      },
+      "level": 1,
+      "confidence": 1.0,
+      "notes": "",
+      "creator": "user",
+      "timestamp": 1765797672.0351348
+    },
+    {
+      "id": "f60d6c9c-91f5-4578-9570-10815644dac9",
+      "type": "rectangle",
+      "coordinates": [
+        [
+          1000.0,
+          800.0
+        ],
+        [
+          1200.0,
+          1000.0
+        ]
+      ],
+      "properties": {
+        "label": "组织区域"
+      },
+      "level": 1,
+      "confidence": 1.0,
+      "notes": "",
+      "creator": "user",
+      "timestamp": 1765797672.0353014
+    }
+  ]
+}

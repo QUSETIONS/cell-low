@@ -1,0 +1,35 @@
+# 智能病理标注助手 - Python依赖清单
+# 基础GUI框架
+PyQt6>=6.4.0
+PyQt6-Qt6>=6.4.0
+
+# 图像处理
+Pillow>=9.0.0
+numpy>=1.21.0
+opencv-python>=4.5.0
+
+# AI和机器学习
+torch>=1.12.0
+torchvision>=0.13.0
+transformers>=4.20.0
+
+# WSI处理
+openslide-python>=1.1.2
+tifffile>=2021.7.2
+
+# 数据处理
+pandas>=1.4.0
+scipy>=1.8.0
+
+# 系统监控
+psutil>=5.9.0
+
+# 可选：GPU支持 (CUDA)
+# torch-audio>=0.12.0+cu116 --extra-index-url https://download.pytorch.org/whl/cu116
+# torchvision>=0.13.0+cu116 --extra-index-url https://download.pytorch.org/whl/cu116
+# torch>=1.12.0+cu116 --extra-index-url https://download.pytorch.org/whl/cu116
+
+# 可选：AI模型相关
+# ultralytics>=8.0.0  # YOLO模型
+# segment-anything>=1.0  # SAM模型
+# git+https://github.com/facebookresearch/segment-anything-2.git  # SAM2 (开发版本)

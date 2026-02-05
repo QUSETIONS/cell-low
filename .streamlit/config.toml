@@ -1,0 +1,11 @@
+[server]
+maxUploadSize = 10240  # 10GB (10240MB) - 足够大的文件上传限制
+
+[theme]
+primaryColor = "#3498db"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f8f9fa"
+textColor = "#2c3e50"
+
+[client]
+showErrorDetails = true
