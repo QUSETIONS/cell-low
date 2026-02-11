@@ -27,10 +27,12 @@ venv/
 env/
 ENV/
 pathology_env/
+.venv*/
 
 # IDE
 .vscode/
 .idea/
+.claude/
 *.swp
 *.swo
 *~
@@ -55,6 +57,7 @@ data/user_annotations/
 models/*.pt
 models/*.pth
 models/*.onnx
+models/*.pkl
 
 # Temporary files
 *.tmp
